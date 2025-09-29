@@ -1,0 +1,1 @@
+import AuthForms from '../AuthForms';\nimport { AuthProvider } from '@/contexts/AuthContext';\n\nexport default function AuthFormsExample() {\n  return (\n    <AuthProvider>\n      <div className=\"flex justify-center items-center min-h-screen bg-background p-4\">\n        <AuthForms onClose={() => console.log('Auth modal closed')} />\n      </div>\n    </AuthProvider>\n  );\n}"
